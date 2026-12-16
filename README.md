@@ -1,5 +1,7 @@
 # VR Teleop · Visual Tracking Sim
 
+**在线 demo：** https://anwufu.github.io/vr-teleop-demo/
+
 一个基于 **Three.js / WebXR** 的机械臂遥操作小仿真：机械臂末端跟随移动目标，HUD 实时显示末端跟踪误差和渲染帧率；支持自动跟随和鼠标/键盘手动控制。
 
 > 个人 demo，不是实验室项目，也不是真实机器人/VR 头显实测。用于展示遥操作交互、2 连杆 IK、目标跟随误差可视化。WebXR 入口需要支持 WebXR 的浏览器或头显。
